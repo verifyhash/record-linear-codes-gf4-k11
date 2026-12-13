@@ -1,0 +1,30 @@
+{
+  "title": "Four New Record Quaternary Linear Codes over GF(4) of Dimension 11: [232,11,154]_4, [227,11,150]_4, [222,11,146]_4, and [218,11,143]_4",
+  "upload_type": "software",
+  "description": "Explicit generator matrices, self-contained trace-form algebraic specifications, and standalone exhaustive verifiers for four new quaternary linear codes over GF(4) of dimension 11 ([232,11,154]_4, [227,11,150]_4, [222,11,146]_4, [218,11,143]_4) obtained by coordinate puncturing of extended narrow-sense BCH [256,11,176]_4, each strictly improving an 18-year-old codetables.de lower bound by +1 and verified exhaustively across all 4,194,303 nonzero codewords.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "coding theory",
+    "linear codes",
+    "quaternary codes",
+    "GF(4)",
+    "BCH codes",
+    "minimum distance",
+    "codetables.de"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-linear-codes-gf4-k11/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

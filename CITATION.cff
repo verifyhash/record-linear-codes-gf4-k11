@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Four New Record Quaternary Linear Codes over GF(4) of Dimension 11: [232,11,154]_4, [227,11,150]_4, [222,11,146]_4, and [218,11,143]_4"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/record-linear-codes-gf4-k11"
+doi: "10.5281/zenodo.25140998"
